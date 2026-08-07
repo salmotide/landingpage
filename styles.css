@@ -8,7 +8,7 @@ a{color:inherit;text-decoration:none}
 .navbar.scrolled{background:rgba(7,13,26,.92);border-color:rgba(24,48,72,.8);backdrop-filter:blur(20px)}
 .nav-inner{height:100%;display:flex;align-items:center;justify-content:space-between}
 .brand{display:flex;align-items:center;gap:10px}
-.brand-logo{width:122px;height:42px;object-fit:contain;border-radius:8px;background:#fff}
+.brand-logo{height:42px;object-fit:contain;border-radius:8px;background:#fff}
 .brand-copy{padding-left:10px;border-left:1px solid rgba(148,163,184,.3)}
 .brand small{display:block;margin-top:1px;color:#94a3b8;font-size:10px}
 .nav-links{display:flex;align-items:center;gap:32px;color:#cbd5e1;font-size:14px;font-weight:700}
@@ -73,8 +73,8 @@ a{color:inherit;text-decoration:none}
 .activity>b,.person>b{flex:0 0 40px;height:40px;display:grid;place-items:center;border-radius:12px;background:rgba(243,111,33,.1);color:var(--orange);font-size:19px}
 .activity h3{margin:0 0 5px;font-size:14px}
 .activity p,.person p{margin:0;color:var(--muted);font-size:12px;line-height:1.6}
-.quote-card{align-self:start;position:sticky;top:110px;padding:35px;border:1px solid rgba(24,48,72,.8);border-radius:24px;background:linear-gradient(135deg,rgba(12,27,50,.9),rgba(7,13,26,.95))}
-.circuit-art{height:205px;display:grid;place-items:center;position:relative;overflow:hidden;border:1px solid rgba(24,48,72,.6);border-radius:16px;background:#070d1a}
+.quote-card{align-self:start;position:sticky;top:110px;padding:35px;border:1px solid rgba(24,48,72,.8);border-radius:24px;background:linear-gradient(135deg,rgba(15, 27, 51, 0.9),rgba(7,13,26,.95))}
+.circuit-art{height:205px;display:grid;place-items:center;position:relative;overflow:hidden;border:1px solid rgba(13, 10, 39, 0.6);border-radius:16px;background:#feffff}
 .circuit-art svg{position:absolute;inset:0;width:100%;height:100%;stroke:var(--orange);stroke-width:.8;fill:var(--orange);opacity:.22}
 .circuit-art div{z-index:1;text-align:center}
 .circuit-art div span{display:grid;place-items:center;width:80px;height:80px;margin:auto;border:1px solid rgba(243,111,33,.3);border-radius:16px;background:rgba(243,111,33,.12);color:var(--orange);font:48px Orbitron;animation:float 6s ease infinite}
